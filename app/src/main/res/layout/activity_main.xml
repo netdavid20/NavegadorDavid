@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F2F7F2">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Navegador David" android:textSize="28sp" android:textStyle="bold"
+        android:textColor="#1B7A3D" android:gravity="center" android:padding="10dp"/>
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="8dp">
+        <EditText android:id="@+id/phoneInput" android:layout_width="0dp" android:layout_weight="1" android:layout_height="50dp" android:hint="Tu número ToDus Ej: 5353783684" android:inputType="phone" android:background="#FFFFFF" android:padding="10dp"/>
+        <Button android:id="@+id/btnLogin" android:layout_width="wrap_content" android:layout_height="50dp" android:text="ENTRAR" android:background="#1B7A3D" android:textColor="#FFFFFF"/>
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="8dp">
+        <EditText android:id="@+id/urlInput" android:layout_width="0dp" android:layout_weight="1" android:layout_height="50dp" android:hint="Escribe google.com" android:background="#FFFFFF" android:padding="10dp"/>
+        <Button android:id="@+id/btnIr" android:layout_width="wrap_content" android:layout_height="50dp" android:text="IR" android:background="#1B7A3D" android:textColor="#FFFFFF"/>
+    </LinearLayout>
+    <WebView android:id="@+id/webView" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:background="#FFFFFF"/>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="LOG DE CONEXIÓN:" android:textStyle="bold" android:padding="8dp"/>
+    <TextView android:id="@+id/logText" android:layout_width="match_parent" android:layout_height="150dp" android:text="Log Navegador David:\n" android:background="#111111" android:textColor="#00FF00" android:padding="10dp"/>
+</LinearLayout>
